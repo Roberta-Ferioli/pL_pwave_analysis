@@ -504,7 +504,7 @@ void Usmani_systematic_random(int runIndex = 0)
     const int    NumEpsForEstimate = 51;    // number of epsilon values of the REAL run (so you can test with fewer)
 
     // radius ~ Gaus(mean = core radius of this mT bin, sigma)
-    const double RadiusSigma[NumMT] = {0.041731, 0.020517, 0.042162, 0.035456, 0.041914, 0.03668};
+    const double RadiusSigma[NumMT] = {0.041731, 0.050217, 0.042162, 0.035456, 0.041914, 0.03668};
 
     // lambda_pSigma0 ~ Uniform(min, max); lambda_pL (genuine) = 1 - (all others), so the sum stays constant
     const double lambdaSigma0Min     = 0.1455;
